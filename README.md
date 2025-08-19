@@ -54,8 +54,8 @@ This project brings the beloved Flappy Bird game to modern Android devices by up
 ### Build Steps
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/flappybird-android15.git
-cd flappybird-android15
+git clone https://github.com/silentone12725/Flappy-bird-android-15-port.git
+cd Flappy-bird-android-15-port
 
 # 2. Build the APK
 apktool b . -o flappybird-android15-unsigned.apk
@@ -67,77 +67,6 @@ jarsigner -verbose -sigalg SHA256withRSA -digestalg SHA-256 -keystore release.ke
 # 4. Align the APK
 zipalign -v 4 flappybird-android15-unsigned.apk flappybird-android15-final.apk
 ```
-
-## 📁 Project Structure
-
-```
-flappybird-android15/
-├── AndroidManifest.xml          # Updated manifest with Android 15 compatibility
-├── apktool.yml                  # APKTool configuration
-├── tree.txt                     # Project structure documentation
-├── assets/                      # Game assets and resources
-│   ├── gfx/                     # Graphics assets
-│   │   └── atlas.png           # Main sprite atlas
-│   └── sounds/                  # Audio files
-│       ├── sfx_die.ogg         # Death sound effect
-│       ├── sfx_hit.ogg         # Collision sound effect
-│       ├── sfx_point.ogg       # Score sound effect
-│       ├── sfx_swooshing.ogg   # Wing swoosh sound
-│       └── sfx_wing.ogg        # Wing flap sound
-├── build/                       # Build artifacts
-│   ├── resources.zip           # Compiled resources
-│   └── apk/                    # APK build components
-│       ├── AndroidManifest.xml
-│       ├── classes.dex         # Compiled Java bytecode
-│       ├── resources.arsc      # Compiled resources table
-│       └── res/                # Processed resources
-│           ├── color/          # Color state lists
-│           ├── drawable/       # Vector drawables and XML graphics
-│           ├── drawable-hdpi-v4/    # High density graphics
-│           ├── drawable-ldpi-v4/    # Low density graphics  
-│           ├── drawable-mdpi-v4/    # Medium density graphics
-│           ├── drawable-xhdpi-v4/   # Extra high density graphics
-│           ├── drawable-xxhdpi-v4/  # Extra extra high density graphics
-│           ├── drawable-xxxhdpi-v4/ # Extra extra extra high density graphics
-│           ├── layout/         # UI layout files
-│           │   └── activity_splash.xml
-│           └── raw/            # Raw resources
-│               └── atlas.txt   # Sprite atlas configuration
-├── lib/                        # Native libraries (AndEngine)
-│   ├── arm64-v8a/             # ARM64 support (64-bit, NEW)
-│   │   └── libandengine.so
-│   ├── armeabi/               # Legacy ARM support (32-bit)
-│   │   └── libandengine.so
-│   ├── armeabi-v7a/          # Modern ARM support (32-bit)
-│   │   └── libandengine.so
-│   └── x86/                   # Intel x86 support (32-bit)
-│       └── libandengine.so
-├── original/                   # Original APK backup and metadata
-│   ├── AndroidManifest.xml    # Original manifest (for reference)
-│   └── META-INF/              # Original signing certificates
-│       ├── CERT.RSA
-│       ├── CERT.SF
-│       └── MANIFEST.MF
-└── smali/                     # Decompiled Java code (not shown in tree)
-```
-
-### 🎨 Asset Details
-
-#### **Graphics (`assets/gfx/`)**
-- `atlas.png` - Complete sprite sheet containing all game graphics (bird, pipes, background, UI elements)
-
-#### **Audio (`assets/sounds/`)**
-- High-quality OGG audio files for all game sound effects
-- Optimized for mobile playback with minimal latency
-
-#### **Multi-Density Support**
-The project includes launcher icons and UI elements optimized for all Android screen densities:
-- **LDPI** (120dpi) - Legacy low-density screens
-- **MDPI** (160dpi) - Medium-density screens  
-- **HDPI** (240dpi) - High-density screens
-- **XHDPI** (320dpi) - Extra high-density screens
-- **XXHDPI** (480dpi) - Extra extra high-density screens
-- **XXXHDPI** (640dpi) - Extra extra extra high-density screens
 
 ## 🔄 Changelog
 
