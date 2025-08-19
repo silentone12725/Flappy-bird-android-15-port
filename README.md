@@ -1,6 +1,6 @@
 ![Project Logo](com.dotgears.flappybird-1.3-4-minAP21/res/drawable-xxxhdpi-v4/ic_launcher.png)
 
-# Flappy Bird Android 15 Compatible
+# Flappy Bird Android 15 Port
 
 A modernized version of the classic Flappy Bird game, updated for full compatibility with Android 15 and modern Android devices.
 
